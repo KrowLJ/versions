@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "krow_vehicleshop": {
+      "version": "1.0.0",
+      "changelog": "Initial release",
+      "required": false,
+      "download": "https://krow.tebex.io/"
+    }
+  }
+}
