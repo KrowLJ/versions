@@ -2,9 +2,27 @@
   "scripts": {
     "krow_vehicleshop": {
       "version": "1.1.0",
-      "changelog": "Added vehicle key delivery on purchase (QB/QBX/ESX) with auto-detection and editable hooks in sh_utils.lua.",
-      "required": true,
-      "download": "https://krow.tebex.io/"
+      "changelog": "Added vehicle key delivery...",
+      "download": "https://keymaster.fivem.net/asset-grants",
+      "required": false
+    },
+    "krow_hud_modern": {
+      "version": "1.0.0",
+      "changelog": "Versión inicial de Krow Modern HUD",
+      "download": "https://keymaster.fivem.net/asset-grants",
+      "required": false
+    },
+    "krow_hud_minimal": {
+      "version": "1.0.1",
+      "changelog": "Corrección de alineación del indicador de voz",
+      "download": "https://keymaster.fivem.net/asset-grants",
+      "required": false
+    },
+    "krow_hud_future": {
+      "version": "1.0.0",
+      "changelog": "Versión inicial de Krow Future HUD",
+      "download": "https://keymaster.fivem.net/asset-grants",
+      "required": false
     }
   }
 }
